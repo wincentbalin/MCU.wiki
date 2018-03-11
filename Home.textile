@@ -50,3 +50,7 @@ h2. TODO
 * Integrate libsndfile for decoding files recorded previously
 
 * Implement other bitstream decoders
+
+h2. Miscellaneous
+
+This software was used in the project "MetroChange":https://web.archive.org/web/*/http://metrochange.tumblr.com/.
