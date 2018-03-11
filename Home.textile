@@ -53,4 +53,4 @@ h2. TODO
 
 h2. Miscellaneous
 
-This software was used in the project "MetroChange":https://web.archive.org/web/*/http://metrochange.tumblr.com/.
+This software was used in the project "MetroChange":http://metrochange.tumblr.com/ ("WaybackMachine":https://web.archive.org/web/*/http://metrochange.tumblr.com/).
